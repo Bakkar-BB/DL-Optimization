@@ -1,0 +1,6 @@
+Experiment,Config,Test Accuracy,Training Time (s)
+Regularization,No regularization,0.8225,3595.6
+Regularization,Dropout only,0.7909,3304.0
+Regularization,BatchNorm only,0.8659,5181.9
+Regularization,L2 only,0.8139,2815.9
+Regularization,Full (BN+Drop+L2),0.8137,4589.8
